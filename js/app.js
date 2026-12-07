@@ -21,6 +21,10 @@ button.addEventListener('click', () => {
   // code runs here
 })
 
+button.addEventListener('mouseover', () => {
+  console.log ("mouseover");
+})
+
 //Functions
 
 function increaseNumber() {
