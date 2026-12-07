@@ -58,6 +58,7 @@ function scoreCheck (){
 function resetGame () {
   count = 0;
   button.disabled = false;
+  button.innerText = "Click ME";
 }
 
 function changeColor (){
@@ -81,7 +82,7 @@ button.addEventListener('click', () => {
 })
 
 text.innerText = "Heyyyyy";
-text.style.color = "green";
+text.style.color = "black";
 
 
 
@@ -95,3 +96,4 @@ text.style.color = "green";
 // 5000 - 7499 orange DONE
 // 7500 - 9999 red DONE
 // 10000 (you win) green DONE
+// Button disabled true and false DONE
