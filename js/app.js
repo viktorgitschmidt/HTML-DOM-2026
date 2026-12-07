@@ -51,11 +51,13 @@ function changeText () {
 function scoreCheck (){
   if (count >= winningScore) {
     text.innerText = "You win!" ;
+    button.disabled = true;
   }
 }
 
 function resetGame () {
   count = 0;
+  button.disabled = false;
 }
 
 function changeColor (){
@@ -88,8 +90,8 @@ text.style.color = "green";
 // Winning score can be easily configured in code (core variable) DONE
 // Reset button on page DONE
 // Clicking button reset score to zero DONE
-// 0 - 2499: black
-// 2500 - 4999 yellow
-// 5000 - 7499 orange
-// 7500 - 9999 red
-// 10000 (you win) green
+// 0 - 2499: black DONE
+// 2500 - 4999 yellow DONE
+// 5000 - 7499 orange DONE
+// 7500 - 9999 red DONE
+// 10000 (you win) green DONE
