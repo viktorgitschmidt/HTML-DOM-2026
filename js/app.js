@@ -1,15 +1,17 @@
-
-//references
-
-const text = document.getElementById('text');
-const button = document.getElementById('button0');
-
-
 //Core Variables
 
 let count = 0;
 let increasePerClick = 500;
 const winningScore = 10000;
+
+
+
+//references
+
+const text = document.getElementById('text');
+const button = document.getElementById('button0');
+const resetButton = document.getElementById('buttonReset');
+
 
 
 
@@ -21,6 +23,11 @@ button.addEventListener('click', () => {
   updateNumber();
   scoreCheck();
   // code runs here
+})
+
+resetButton.addEventListener('click', () => {
+resetGame ();
+updateNumber();
 })
 
 button.addEventListener('mouseover', () => {
@@ -46,6 +53,10 @@ function scoreCheck (){
   }
 }
 
+function resetGame () {
+  count = 0;
+}
+
 button.addEventListener('click', () => {
   changeText ();
 })
@@ -53,6 +64,11 @@ button.addEventListener('click', () => {
 text.innerText = "Heyyyyy";
 text.style.color = "green";
 
-// Player wins when score is at 10,000 or more check
-// Page says "You win!" check
-// Winning score can be easily configured in code (core variable) check
+
+
+// Player wins when score is at 10,000 or more DONE
+// Page says "You win!" DONE
+// Winning score can be easily configured in code (core variable) DONE
+// Reset button on page DONE
+// Clicking button reset score to zero DONE
+
