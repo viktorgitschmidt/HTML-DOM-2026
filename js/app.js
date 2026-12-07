@@ -22,6 +22,7 @@ button.addEventListener('click', () => {
   increaseNumber(increasePerClick);
   updateNumber();
   scoreCheck();
+  changeColor();
   // code runs here
 })
 
@@ -57,6 +58,22 @@ function resetGame () {
   count = 0;
 }
 
+function changeColor (){
+  if (count <= 2499) {
+    text.style.color = "black";
+  }
+  else if (count <= 4999) {
+    text.style.color = "yellow";
+  }
+  else if (count <= 7499) {
+    text.style.color = "orange";
+  }
+  else if (count === 10000) {
+    text.style.color = "green";
+  }
+}
+
+
 button.addEventListener('click', () => {
   changeText ();
 })
@@ -71,4 +88,8 @@ text.style.color = "green";
 // Winning score can be easily configured in code (core variable) DONE
 // Reset button on page DONE
 // Clicking button reset score to zero DONE
-
+// 0 - 2499: black
+// 2500 - 4999 yellow
+// 5000 - 7499 orange
+// 7500 - 9999 red
+// 10000 (you win) green
