@@ -12,6 +12,7 @@ const text = document.getElementById('text');
 const button = document.getElementById('button0');
 const resetButton = document.getElementById('buttonReset');
 
+const textInput = document.getElementById('textInput');
 
 
 
@@ -34,6 +35,21 @@ updateNumber();
 button.addEventListener('mouseover', () => {
   console.log ("mouseover");
 })
+
+textInput.addEventListener('focusout', () => {
+  console.log("Hey");
+ console.log (checkInput(textInput.value));
+
+});
+
+function checkInput (personnummer){
+  // personnummer >= 10
+  // personnummer <= 12
+  return personnummer.length === 10 || personnummer.length === 12;
+
+
+
+}
 
 //Functions
 
@@ -97,3 +113,4 @@ text.style.color = "black";
 // 7500 - 9999 red DONE
 // 10000 (you win) green DONE
 // Button disabled true and false DONE
+// Manage textInput info
