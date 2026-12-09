@@ -4,6 +4,7 @@ let count = 0;
 let increasePerClick = 500;
 const winningScore = 10000;
 
+let entries = []; // array
 
 
 //references
@@ -13,10 +14,18 @@ const button = document.getElementById('button0');
 const resetButton = document.getElementById('buttonReset');
 
 const textInput = document.getElementById('textInput');
-
+const warning = document.getElementById('warning');
+const saveButton = document.getElementById('saveButton');
 
 
 //Events
+
+
+saveButton.addEventListener('click', () => {
+  // We want to save the input somewhere
+  storeInput();
+  showInput();
+})
 
 button.addEventListener('click', () => {
   changeText ();
@@ -37,14 +46,16 @@ button.addEventListener('mouseover', () => {
 })
 
 textInput.addEventListener('focusout', () => {
-  console.log("Hey");
  console.log (checkInput(textInput.value));
+ if (!checkInput(textInput.value)) {
+   warning.innerText = 'Invalid';
+ } else {
+   warning.innerText = "!";
+ }
 
 });
 
 function checkInput (personnummer){
-  // personnummer >= 10
-  // personnummer <= 12
   return personnummer.length === 10 || personnummer.length === 12;
 
 
@@ -92,6 +103,16 @@ function changeColor (){
   }
 }
 
+function storeInput(){
+  entries.push(textInput.value);
+
+}
+
+function showInput(){
+  entries.forEach((element) => {
+    console.log(element);
+  })
+}
 
 button.addEventListener('click', () => {
   changeText ();
